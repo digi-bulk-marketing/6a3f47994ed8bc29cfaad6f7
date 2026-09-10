@@ -1,9 +1,14 @@
 # LETS CONNECT
 
-- Rebranding ID: 6a3f47994ed8bc29cfaad6f7
-- User ID: 6a3f477a4ed8bc29cfaad061
-- App name: LETS CONNECT
-- Product name: Button Sender
+LETS CONNECT by SAG ENTERPRISES.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/699accbb-3b86-480d-a963-1e3748026163.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/699accbb-3b86-480d-a963-1e3748026163.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/6a3f47994ed8bc29cfaad6f7/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **LETS CONNECT** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/6a3f47994ed8bc29cfaad6f7/releases/latest) and reinstall.
